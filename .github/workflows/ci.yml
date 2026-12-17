@@ -12,9 +12,10 @@ on:
 permissions:
   contents: read
 
+# A newer push to a pull request cancels its older run; runs on main always finish.
 concurrency:
-  group: ci-${{ github.ref }}
-  cancel-in-progress: true
+  group: ci-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   service:
