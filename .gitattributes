@@ -1,0 +1,10 @@
+# LF everywhere, on every platform, so the formatting check gives the same answer on Windows and in CI.
+* text=auto eol=lf
+
+# Binary assets
+*.png binary
+*.jpg binary
+*.dds binary
+*.vtf binary
+*.vpk binary
+*.zip binary

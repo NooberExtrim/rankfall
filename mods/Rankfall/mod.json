@@ -1,0 +1,8 @@
+{
+  "Name": "Rankfall",
+  "Description": "Ranked competitive play for Titanfall 2: Duel 1v1 and 5v5 Capture the Flag.",
+  "Version": "0.1.0",
+  "LoadPriority": 1,
+  "RequiredOnClient": true,
+  "Scripts": []
+}

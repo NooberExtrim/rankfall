@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Rankfall.Api/Rankfall.Api.csproj" />
+    <Project Path="src/Rankfall.Application/Rankfall.Application.csproj" />
+    <Project Path="src/Rankfall.Domain/Rankfall.Domain.csproj" />
+    <Project Path="src/Rankfall.Infrastructure/Rankfall.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Rankfall.Api.Tests/Rankfall.Api.Tests.csproj" />
+    <Project Path="tests/Rankfall.Architecture.Tests/Rankfall.Architecture.Tests.csproj" />
+    <Project Path="tests/Rankfall.Domain.Tests/Rankfall.Domain.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/Rankfall.Simulator/Rankfall.Simulator.csproj" />
+  </Folder>
+</Solution>

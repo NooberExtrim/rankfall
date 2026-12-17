@@ -1,0 +1,6 @@
+﻿@Rankfall.Api_HostAddress = http://localhost:5112
+
+GET {{Rankfall.Api_HostAddress}}/health
+Accept: application/json
+
+###
