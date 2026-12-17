@@ -2,7 +2,7 @@
 
 Ranked competitive play for Titanfall 2, built on [Northstar](https://northstar.tf). Two queues, each with its own rank: **Duel** (1v1) and **Capture the Flag** (5v5). Players get Elo-based ratings with placement matches, divisions from Bronze to Champion, and automatic matchmaking.
 
-> **Status:** Phase 0 (spikes). Nothing is playable yet. Phase 0 checks whether Northstar can do what the design needs; see the [Phase 0 milestone](../../milestone/1).
+> **Status:** Phase 0 (spikes). Nothing is playable yet. Phase 0 checks whether Northstar can do what the design needs; see the [Phase 0 milestone](https://github.com/NooberExtrim/rankfall/milestone/1).
 
 ## How it works
 
